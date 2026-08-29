@@ -1,4 +1,16 @@
 
+# Unreleased
+
+* `defmt` requirement moved from `0.3.8` to `0.3.100` (still the 0.3 line, so the
+  `defmt-03` feature keeps its meaning). `defmt` 1.x is deliberately NOT adopted:
+  the feature is named `defmt-03` and encodes which `defmt::Format` trait version
+  downstream embedded crates link against, so moving to 1.x is a breaking change
+  that needs a separate `defmt-1` feature rather than a version bump.
+* `bytemuck` requirement written out as `1.25.2` instead of the truncated `1.17`
+  — this is the version already being resolved and tested against, and the
+  declared floor now says so. `bytemuck` 1.25.2 is edition 2018 with no declared
+  `rust-version`, so the crate's `rust-version = "1.64"` is unaffected.
+
 # 0.8.41
 
 * Renamed `.alpha(new_val)` method to `.with_alpha(new_val)`.
